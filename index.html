@@ -146,6 +146,8 @@ section{padding:52px 0 6px}
 .entry .meta{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-family:"IBM Plex Mono",monospace;color:var(--muted)}
 .entry .cat{font-family:"Libre Franklin",sans-serif;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:11.5px;padding:4px 10px;border-radius:999px}
 .entry h3{font-family:"Newsreader",serif;font-size:23px;line-height:1.25;margin:0;font-weight:600}
+.entry h3 a{color:inherit;text-decoration:none}
+.entry h3 a:hover{text-decoration:underline}
 .entry p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
 .entry .foot{display:flex;gap:14px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:13px}
 .entry .foot b{color:var(--ink)}
@@ -496,6 +498,11 @@ WEEK.forEach(function(d, i){
 /* Archive */
 var CATS = { 'Life Sciences':'#0e7c7b','Chemistry':'#7c4dbd','Robotics':'#b97d10','Medicine':'#c2185b','Economics':'#2e7d32' };
 var ENTRIES = [
+  {date:'Dec 26, 2026', cat:'Medicine', title:'A Protein Circuit That Hunts Cancer Cells', dek:'Caltech engineers built a tiny protein circuit that senses a cancer signal inside a cell and kills only that cell, leaving healthy cells alone.', read:'3 min read', video:'2:16 video', words:'6 new words', url:'article-protein-circuit.html'},
+  {date:'Dec 22, 2026', cat:'Chemistry', title:'A Removable Shield Saves Wood\'s Hidden Glue', dek:'Adding boric acid to the paper mill\'s cooking water shields lignin from damage, so wood\'s natural glue can become useful chemicals instead of being burned.', read:'3 min read', video:'2:20 video', words:'11 new words', url:'article-lignin-shield.html'},
+  {date:'Dec 21, 2026', cat:'Life Sciences', title:'A Coral Re-Edits Its Genes in the Heat', dek:'A staghorn coral survives heatwaves by re-editing the messages copied from its genes — at least 40% of its genes shift their splicing as the water gets hotter.', read:'3 min read', video:'2:11 video', words:'10 new words', url:'article-coral-genes.html'},
+  {date:'Dec 15, 2026', cat:'Chemistry', title:'A Little Water Switches On a Catalyst', dek:'A copper–zinc catalyst that turns CO₂ into methanol stays almost silent when dry — until a trace of water builds its active sites and switches the reaction on.', read:'3 min read', video:'2:17 video', words:'16 new words', url:'article-water-catalyst.html'},
+  {date:'Dec 14, 2026', cat:'Life Sciences', title:'Giant Flippers Keep Whales Cool', dek:'A humpback whale\'s huge flippers and tail flukes work like adjustable radiators, releasing almost 80% of the heat the whale can lose in warm tropical water.', read:'3 min read', video:'2:08 video', words:'10 new words', url:'article-whale-flippers.html'},
   {date:'Dec 19, 2026', cat:'Life Sciences', pick:true, title:'One edit, seven years on: is CRISPR still holding?', dek:'Final trial results for the first CRISPR medicine — 45 of 45 patients crisis-free for a year, and the hard preparation behind the headline.', read:'3 min read', video:'2:53 video', words:'5 new words'},
   {date:'Dec 18, 2026', cat:'Robotics', title:'A robot hand that learns by touch', dek:'Soft fingertips covered in sensors let a gripper feel slip before it happens — and adjust its grip in milliseconds.', read:'3 min read', video:'2:41 video', words:'5 new words'},
   {date:'Dec 17, 2026', cat:'Chemistry', title:'The catalyst that pulls carbon from the air', dek:'A new material speeds up direct air capture while using far less heat. What a catalyst does, and why energy cost is everything.', read:'3 min read', video:'2:47 video', words:'5 new words'},
@@ -531,7 +538,7 @@ function drawArchive(){
     card.innerHTML =
       '<div class="meta"><span>' + e.date.toUpperCase() + '</span>' +
       '<span class="cat" style="background:' + color + '22;color:' + (e.pick ? '#fff' : color) + '">' + (e.pick ? '★ Pick of the week · ' : '') + e.cat + '</span></div>' +
-      '<h3>' + e.title + '</h3><p>' + e.dek + '</p>' +
+      '<h3>' + (e.url ? '<a href="' + e.url + '">' + e.title + '</a>' : e.title) + '</h3><p>' + e.dek + '</p>' +
       '<div class="foot"><span><b>' + e.read + '</b></span><span>▶ <b>' + e.video + '</b></span><span><b>' + e.words + '</b></span></div>';
     grid.appendChild(card);
   });
