@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>A Removable Shield Saves Wood&rsquo;s Hidden Glue — Carol Tech Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f5; --paper:#ffffff; --ink:#10202b; --muted:#5a6d76; --line:#d8e0de;
+  --navy:#0a2233; --teal:#0e7c7b; --teal-soft:#e2f1ef; --coral:#e4573d; --coral-soft:#fdeae5;
+  --amber:#b97d10; --amber-soft:#fbf0d9; --shadow:0 18px 44px rgba(10,34,51,.13);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a161e;--paper:#11222e;--ink:#eaf2f2;--muted:#9db4bc;--line:#243c49;--navy:#06141f;--teal:#3ec6c2;--teal-soft:#12333a;--coral:#ff7a5c;--coral-soft:#3a231d;--amber:#e8b44a;--amber-soft:#332a14;--shadow:0 18px 44px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55}
+button,input{font:inherit}
+button{min-height:40px;cursor:pointer}
+a{color:var(--teal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.mast{background:var(--navy);color:#eef6f6}
+.mast-in{display:flex;align-items:center;gap:18px;padding:16px 0 14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;color:inherit;padding:4px 0}
+.brand-mark{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--teal),#14a3a1);display:grid;place-items:center;font-weight:900;font-size:21px;color:#fff;flex:none}
+.brand b{font-size:19px;letter-spacing:-.02em;display:block;line-height:1.15}
+.brand span{font-size:12px;color:#9fc3c6;letter-spacing:.06em;text-transform:uppercase}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#d7e8e8;text-decoration:none;font-weight:600;font-size:14.5px;padding:10px 13px;border-radius:999px}
+nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.mast-rule{border-top:1px solid rgba(255,255,255,.14)}
+.dateline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:9px 0;font-size:12.5px;color:#9fc3c6;font-family:"IBM Plex Mono",monospace}
+.hero{padding:34px 0 8px}
+.kicker{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.chip{background:var(--teal-soft);color:var(--teal);padding:5px 11px;border-radius:999px;letter-spacing:.05em}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:clamp(34px,5.6vw,56px);line-height:1.06;letter-spacing:-.015em;margin:16px 0 14px;max-width:22ch}
+.dek{font-family:"Newsreader",Georgia,serif;font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:62ch;margin:0 0 10px}
+section{padding:30px 0 6px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:26px}
+.sec-head h2{font-family:"Newsreader",serif;font-size:clamp(25px,3.6vw,34px);margin:0;font-weight:600;letter-spacing:-.01em}
+.sec-head p{margin:0;color:var(--muted);font-size:14.5px;max-width:46ch}
+.article{font-family:"Newsreader",Georgia,serif;font-size:19.5px;line-height:1.72;max-width:72ch}
+.article p{margin:0 0 20px}
+.article p:first-of-type::first-letter{font-size:58px;line-height:.85;float:left;padding:6px 10px 0 0;font-weight:600;color:var(--teal)}
+.vocab{font-weight:600;border-bottom:2px dotted var(--coral);cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;padding:0 1px;color:inherit;font-family:inherit;font-size:inherit;min-height:0;display:inline}
+.vocab:hover{background:var(--coral-soft)}
+.vocab-note{font-family:"Libre Franklin",sans-serif;font-size:13.5px;color:var(--muted);background:var(--amber-soft);border-radius:10px;padding:10px 14px;margin:-8px 0 20px;line-height:1.5;max-width:72ch}
+.vocab-note b{color:var(--ink)}
+.vocab-note .ipa{font-family:"IBM Plex Mono",monospace;color:var(--amber)}
+.watch-video{width:100%;max-width:360px;display:block;margin:0 auto;border-radius:22px;background:var(--navy);box-shadow:var(--shadow);aspect-ratio:9/16}
+.caption{font-size:12.5px;color:var(--muted);margin-top:9px;text-align:center}
+.source{font-family:"Libre Franklin",sans-serif;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:34px;line-height:1.6;max-width:72ch}
+.backlink{margin-top:30px;font-weight:600;font-size:15.5px}
+footer{margin-top:70px;background:var(--navy);color:#b9d2d4;padding:38px 0 46px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff;font-size:17px}
+footer p{margin:6px 0 0;font-size:13.5px;max-width:52ch}
+footer .mono{font-size:12.5px}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .article{font-size:18.5px}
+  nav a{padding:9px 10px;font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-in">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">C</span>
+        <span><b>Carol Tech Reference</b><span>One idea from science, every day</span></span>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#archive">Archive</a>
+        <a href="index.html#vocabulary">Vocabulary</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </div>
+    <div class="mast-rule"></div>
+    <div class="dateline"><span>TUESDAY, DECEMBER 22, 2026</span><span>CHEMISTRY · DAILY REFERENCE</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="kicker"><span class="chip" style="background:#7c4dbd22;color:#7c4dbd">Chemistry</span><span>December 22, 2026</span><span aria-hidden="true">·</span><span>3 min read</span><span aria-hidden="true">·</span><span>2:20 video</span></div>
+    <h1>A Removable Shield Saves Wood&rsquo;s Hidden Glue</h1>
+    <p class="dek">Adding boric acid to the paper mill&rsquo;s cooking water shields lignin from damage, so wood&rsquo;s natural glue can become useful chemicals instead of being burned.</p>
+  </div>
+
+  <section id="read">
+    <div class="sec-head"><h2>Read it, then watch it</h2><p>Hard words are underlined. Tap any of them for its pronunciation and a simple definition.</p></div>
+    <article class="article">
+        <p>Wood is built mainly from a few materials. Fibres of <button class="vocab" data-word="cellulose">cellulose</button> give it strength, and <button class="vocab" data-word="lignin">lignin</button> acts like a molecular glue between them. Paper mills want the cellulose, so they cook wood chips in hot <button class="vocab" data-word="alkaline">alkaline</button> water to wash the lignin away. But this harsh cooking damages the lignin: it forms new, <button class="vocab" data-word="irreversible">irreversible</button> carbon&ndash;carbon bonds that are very hard to break. Instead of becoming useful chemicals, much of it is simply burned for energy.</p>
+        <div class="vocab-note" id="vocabNote"><b>Tap an underlined word</b> and its pronunciation and meaning will appear here.</div>
+        <p>In a study published on 16 December 2026 in <em>Nature</em>, a team led by Jeremy Luterbacher at EPFL in Switzerland found a gentler way. They added <button class="vocab" data-word="boric">boric</button> acid, a cheap, common chemical, to the cooking water. It forms temporary bonds with particular groups on the lignin, like a removable shield, protecting its structure and helping it dissolve so it separates more easily. The team calls this borate-assisted <button class="vocab" data-word="fractionation">fractionation</button>, or BAF. Unlike earlier methods, it works in water under conditions similar to those already used in mills, without costly organic solvents. Afterwards, acidifying and washing removes the shield and restores the lignin&rsquo;s original chemical groups.</p>
+        <p>The researchers tested birch, beech, spruce and pine. Protected lignin yielded roughly two to three times as many phenolic <button class="vocab" data-word="monomers">monomers</button> &mdash; small building blocks for chemical manufacturing &mdash; as lignin extracted without protection. The recovered lignin also worked as a wood <button class="vocab" data-word="adhesive">adhesive</button> with greater bonding strength. Meanwhile, the cellulose pulp made paper with <button class="vocab" data-word="tensile">tensile</button> strength comparable to conventional Kraft pulp, and the team recovered much of the wood&rsquo;s <button class="vocab" data-word="xylan">xylan</button> at over 96% purity.</p>
+        <p>The process also recycles its chemicals: about 81% of the boric acid and 96% of the sodium hydroxide were recovered, leaving only <button class="vocab" data-word="trace">trace</button> amounts in the products. That matters, because boric acid is on the European Chemicals Agency&rsquo;s list of substances of very high concern, so it should stay inside the plant. This is still laboratory-scale work. But if it scales up, the same wood could give paper, renewable chemicals and adhesives &mdash; instead of burning its hidden glue.</p>
+    </article>
+  </section>
+
+  <section id="watch">
+    <div class="sec-head"><h2>Watch the video</h2><p>The short vertical video for this reference.</p></div>
+    <video class="watch-video" controls preload="metadata" src="lignin-shield.mp4" playsinline></video>
+    <p class="caption">▶ 2:20 · A Removable Shield Saves Wood&rsquo;s Hidden Glue</p>
+    <div class="source">Source: Li, Bi, Rolland et al., &ldquo;Reversible lignin stabilization during aqueous alkaline pulping&rdquo;, <em>Nature</em> 660, 739&ndash;744 (2026), published 16 December 2026. DOI: <a href="https://www.nature.com/articles/s41586-026-11372-z">10.1038/s41586-026-11372-z</a></div>
+    <p class="backlink"><a href="index.html">← Back to all articles</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Carol Tech Reference</b>
+      <p>One idea from science, every day — explained in plain English, with sources.</p>
+    </div>
+    <div class="mono">NEW REFERENCE EVERY MORNING<br>ARTICLES · VIDEOS · VOCABULARY</div>
+  </div>
+</footer>
+
+<script>
+var WORDS = {
+  cellulose:{word:"cellulose",ipa:"/ˈseljəloʊs/",def:"The strong fibres that form the walls of plant cells and give wood its strength."},
+  lignin:{word:"lignin",ipa:"/ˈlɪɡnɪn/",def:"The natural glue in wood that holds the fibres together."},
+  alkaline:{word:"alkaline",ipa:"/ˈælkəlaɪn/",def:"Like a base — the opposite of an acid. Sodium hydroxide, used in the cooking water, is strongly alkaline."},
+  irreversible:{word:"irreversible",ipa:"/ˌɪrɪˈvɜːrsəbəl/",def:"Impossible to undo or change back."},
+  boric:{word:"boric acid",ipa:"/ˈbɔːrɪk/",def:"A cheap, weak acid made with the element boron, here used to protect the lignin."},
+  fractionation:{word:"fractionation",ipa:"/ˌfrækʃəˈneɪʃən/",def:"Separating a mixture into its different parts."},
+  monomers:{word:"monomers",ipa:"/ˈmɒnəmərz/",def:"Small single molecules that can be joined together to build larger materials and chemicals."},
+  adhesive:{word:"adhesive",ipa:"/ədˈhiːsɪv/",def:"A substance that sticks things together; a glue."},
+  tensile:{word:"tensile",ipa:"/ˈtensəl/",def:"Relating to stretching or pulling; tensile strength is how much pulling a material can take before it breaks."},
+  xylan:{word:"xylan",ipa:"/ˈzaɪlæn/",def:"A sugar-based material in plant cell walls — part of what holds wood together."},
+  trace:{word:"trace",ipa:"/treɪs/",def:"A very small amount, almost too small to measure."}
+};
+var note = document.getElementById('vocabNote');
+document.querySelectorAll('.vocab').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var w = WORDS[btn.dataset.word];
+    note.innerHTML = '<b>' + w.word + '</b> <span class="ipa">' + w.ipa + '</span> — ' + w.def;
+    note.scrollIntoView({block:'nearest', behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>

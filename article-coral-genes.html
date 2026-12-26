@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>A Coral Re-Edits Its Genes in the Heat — Carol Tech Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f5; --paper:#ffffff; --ink:#10202b; --muted:#5a6d76; --line:#d8e0de;
+  --navy:#0a2233; --teal:#0e7c7b; --teal-soft:#e2f1ef; --coral:#e4573d; --coral-soft:#fdeae5;
+  --amber:#b97d10; --amber-soft:#fbf0d9; --shadow:0 18px 44px rgba(10,34,51,.13);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a161e;--paper:#11222e;--ink:#eaf2f2;--muted:#9db4bc;--line:#243c49;--navy:#06141f;--teal:#3ec6c2;--teal-soft:#12333a;--coral:#ff7a5c;--coral-soft:#3a231d;--amber:#e8b44a;--amber-soft:#332a14;--shadow:0 18px 44px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55}
+button,input{font:inherit}
+button{min-height:40px;cursor:pointer}
+a{color:var(--teal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.mast{background:var(--navy);color:#eef6f6}
+.mast-in{display:flex;align-items:center;gap:18px;padding:16px 0 14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;color:inherit;padding:4px 0}
+.brand-mark{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--teal),#14a3a1);display:grid;place-items:center;font-weight:900;font-size:21px;color:#fff;flex:none}
+.brand b{font-size:19px;letter-spacing:-.02em;display:block;line-height:1.15}
+.brand span{font-size:12px;color:#9fc3c6;letter-spacing:.06em;text-transform:uppercase}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#d7e8e8;text-decoration:none;font-weight:600;font-size:14.5px;padding:10px 13px;border-radius:999px}
+nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.mast-rule{border-top:1px solid rgba(255,255,255,.14)}
+.dateline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:9px 0;font-size:12.5px;color:#9fc3c6;font-family:"IBM Plex Mono",monospace}
+.hero{padding:34px 0 8px}
+.kicker{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.chip{background:var(--teal-soft);color:var(--teal);padding:5px 11px;border-radius:999px;letter-spacing:.05em}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:clamp(34px,5.6vw,56px);line-height:1.06;letter-spacing:-.015em;margin:16px 0 14px;max-width:22ch}
+.dek{font-family:"Newsreader",Georgia,serif;font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:62ch;margin:0 0 10px}
+section{padding:30px 0 6px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:26px}
+.sec-head h2{font-family:"Newsreader",serif;font-size:clamp(25px,3.6vw,34px);margin:0;font-weight:600;letter-spacing:-.01em}
+.sec-head p{margin:0;color:var(--muted);font-size:14.5px;max-width:46ch}
+.article{font-family:"Newsreader",Georgia,serif;font-size:19.5px;line-height:1.72;max-width:72ch}
+.article p{margin:0 0 20px}
+.article p:first-of-type::first-letter{font-size:58px;line-height:.85;float:left;padding:6px 10px 0 0;font-weight:600;color:var(--teal)}
+.vocab{font-weight:600;border-bottom:2px dotted var(--coral);cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;padding:0 1px;color:inherit;font-family:inherit;font-size:inherit;min-height:0;display:inline}
+.vocab:hover{background:var(--coral-soft)}
+.vocab-note{font-family:"Libre Franklin",sans-serif;font-size:13.5px;color:var(--muted);background:var(--amber-soft);border-radius:10px;padding:10px 14px;margin:-8px 0 20px;line-height:1.5;max-width:72ch}
+.vocab-note b{color:var(--ink)}
+.vocab-note .ipa{font-family:"IBM Plex Mono",monospace;color:var(--amber)}
+.watch-video{width:100%;max-width:360px;display:block;margin:0 auto;border-radius:22px;background:var(--navy);box-shadow:var(--shadow);aspect-ratio:9/16}
+.caption{font-size:12.5px;color:var(--muted);margin-top:9px;text-align:center}
+.source{font-family:"Libre Franklin",sans-serif;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:34px;line-height:1.6;max-width:72ch}
+.backlink{margin-top:30px;font-weight:600;font-size:15.5px}
+footer{margin-top:70px;background:var(--navy);color:#b9d2d4;padding:38px 0 46px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff;font-size:17px}
+footer p{margin:6px 0 0;font-size:13.5px;max-width:52ch}
+footer .mono{font-size:12.5px}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .article{font-size:18.5px}
+  nav a{padding:9px 10px;font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-in">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">C</span>
+        <span><b>Carol Tech Reference</b><span>One idea from science, every day</span></span>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#archive">Archive</a>
+        <a href="index.html#vocabulary">Vocabulary</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </div>
+    <div class="mast-rule"></div>
+    <div class="dateline"><span>MONDAY, DECEMBER 21, 2026</span><span>LIFE SCIENCES · DAILY REFERENCE</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="kicker"><span class="chip" style="background:#0e7c7b22;color:#0e7c7b">Life Sciences</span><span>December 21, 2026</span><span aria-hidden="true">·</span><span>3 min read</span><span aria-hidden="true">·</span><span>2:11 video</span></div>
+    <h1>A Coral Re-Edits Its Genes in the Heat</h1>
+    <p class="dek">A staghorn coral survives heatwaves by re-editing the messages copied from its genes — at least 40% of its genes shift their splicing as the water gets hotter.</p>
+  </div>
+
+  <section id="read">
+    <div class="sec-head"><h2>Read it, then watch it</h2><p>Hard words are underlined. Tap any of them for its pronunciation and a simple definition.</p></div>
+    <article class="article">
+        <p>A coral cannot swim away from a marine heatwave. Corals are <button class="vocab" data-word="sessile">sessile</button> animals, fixed in place, so they must endure hot water where they sit. A study published on 16 December 2026 in <em>Nature Communications</em> shows one way the <button class="vocab" data-word="staghorn">staghorn</button> coral <em>Acropora cervicornis</em> copes: it re-edits the messages copied from its genes, a process called alternative <button class="vocab" data-word="splicing">splicing</button>.</p>
+        <div class="vocab-note" id="vocabNote"><b>Tap an underlined word</b> and its pronunciation and meaning will appear here.</div>
+        <p>When a gene is switched on, the cell first copies it into an RNA <button class="vocab" data-word="transcript">transcript</button>. Before that message can be used, the cell cuts out sections called <button class="vocab" data-word="introns">introns</button> and joins the remaining pieces together. By keeping, skipping or rearranging pieces, one gene can produce several different messages &mdash; rather like editing the same film clips into different short films. Plants use this trick widely to respond to stress, but it had barely been studied in corals.</p>
+        <p>The researchers exposed coral fragments to low, medium and high heat stress &mdash; 33&deg;C, 35&deg;C and 37&deg;C &mdash; and then let them recover overnight. They tracked splicing across the genome and also measured the <button class="vocab" data-word="photosynthetic">photosynthetic</button> efficiency of the tiny algal <button class="vocab" data-word="symbiont">symbiont</button> living inside the coral, which supplies much of its food.</p>
+        <p>The editing was extensive: at least 40% of all the coral&rsquo;s genes showed reproducible shifts in splicing during the heat and recovery. Splicing increased as the water got hotter, and the commonest change was intron <button class="vocab" data-word="retention">retention</button> &mdash; pieces that are normally cut out were kept in the message. This even affected transcripts that regulate splicing itself, so the editing system was editing its own editors. After the mild 33&deg;C treatment, splicing returned to <button class="vocab" data-word="baseline">baseline</button> levels overnight. After 35&deg;C and 37&deg;C, the changes persisted, and the symbiont&rsquo;s photosynthesis did not recover. The pattern suggests that gentle heat triggers a reversible way to <button class="vocab" data-word="acclimate">acclimate</button>, while stronger heat pushes the coral past a threshold it cannot quickly undo. Although corals are animals, this plant-like strategy may give scientists an early molecular warning of heat damage &mdash; though a short laboratory test cannot by itself predict how whole reefs will fare.</p>
+    </article>
+  </section>
+
+  <section id="watch">
+    <div class="sec-head"><h2>Watch the video</h2><p>The short vertical video for this reference.</p></div>
+    <video class="watch-video" controls preload="metadata" src="coral-genes.mp4" playsinline></video>
+    <p class="caption">▶ 2:11 · A Coral Re-Edits Its Genes in the Heat</p>
+    <div class="source">Source: Stankiewicz, Valenzuela et al., &ldquo;Alternative splicing in a coral during heat stress acclimation and recovery&rdquo;, <em>Nature Communications</em> (2026), published 16 December 2026. DOI: <a href="https://www.nature.com/articles/s41467-026-80515-7">10.1038/s41467-026-80515-7</a></div>
+    <p class="backlink"><a href="index.html">← Back to all articles</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Carol Tech Reference</b>
+      <p>One idea from science, every day — explained in plain English, with sources.</p>
+    </div>
+    <div class="mono">NEW REFERENCE EVERY MORNING<br>ARTICLES · VIDEOS · VOCABULARY</div>
+  </div>
+</footer>
+
+<script>
+var WORDS = {
+  sessile:{word:"sessile",ipa:"/ˈsesaɪl/",def:"Fixed in one place and unable to move around."},
+  staghorn:{word:"staghorn",ipa:"/ˈstæɡhɔːrn/",def:"Shaped like a stag&rsquo;s antlers, with many branches — the shape of this coral."},
+  splicing:{word:"splicing",ipa:"/ˈsplaɪsɪŋ/",def:"The way a cell cuts the RNA message copied from a gene and rejoins the pieces, sometimes in a new order."},
+  transcript:{word:"transcript",ipa:"/ˈtrænskrɪpt/",def:"The RNA copy a cell makes from a gene before turning the message into a protein."},
+  introns:{word:"introns",ipa:"/ˈɪntrɒnz/",def:"Sections of a gene&rsquo;s message that are usually cut out before the message is used."},
+  photosynthetic:{word:"photosynthetic",ipa:"/ˌfoʊtoʊsɪnˈθetɪk/",def:"Able to make food from sunlight, the way plants and algae do."},
+  symbiont:{word:"symbiont",ipa:"/ˈsɪmbaɪɒnt/",def:"A living thing that lives inside or on another one, with both partners benefiting."},
+  retention:{word:"retention",ipa:"/rɪˈtenʃən/",def:"Keeping something in place instead of removing it."},
+  baseline:{word:"baseline",ipa:"/ˈbeɪslaɪn/",def:"The normal starting level, used for comparison."},
+  acclimate:{word:"acclimate",ipa:"/ˈækləmeɪt/",def:"To adjust to new conditions, such as hotter water, over time."}
+};
+var note = document.getElementById('vocabNote');
+document.querySelectorAll('.vocab').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var w = WORDS[btn.dataset.word];
+    note.innerHTML = '<b>' + w.word + '</b> <span class="ipa">' + w.ipa + '</span> — ' + w.def;
+    note.scrollIntoView({block:'nearest', behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>

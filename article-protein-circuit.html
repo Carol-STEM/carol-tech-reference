@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>A Protein Circuit That Hunts Cancer Cells — Carol Tech Reference</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800;900&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f5; --paper:#ffffff; --ink:#10202b; --muted:#5a6d76; --line:#d8e0de;
+  --navy:#0a2233; --teal:#0e7c7b; --teal-soft:#e2f1ef; --coral:#e4573d; --coral-soft:#fdeae5;
+  --amber:#b97d10; --amber-soft:#fbf0d9; --shadow:0 18px 44px rgba(10,34,51,.13);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0a161e;--paper:#11222e;--ink:#eaf2f2;--muted:#9db4bc;--line:#243c49;--navy:#06141f;--teal:#3ec6c2;--teal-soft:#12333a;--coral:#ff7a5c;--coral-soft:#3a231d;--amber:#e8b44a;--amber-soft:#332a14;--shadow:0 18px 44px rgba(0,0,0,.4)}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.55}
+button,input{font:inherit}
+button{min-height:40px;cursor:pointer}
+a{color:var(--teal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Mono",monospace}
+.mast{background:var(--navy);color:#eef6f6}
+.mast-in{display:flex;align-items:center;gap:18px;padding:16px 0 14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;text-decoration:none;color:inherit;padding:4px 0}
+.brand-mark{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--teal),#14a3a1);display:grid;place-items:center;font-weight:900;font-size:21px;color:#fff;flex:none}
+.brand b{font-size:19px;letter-spacing:-.02em;display:block;line-height:1.15}
+.brand span{font-size:12px;color:#9fc3c6;letter-spacing:.06em;text-transform:uppercase}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#d7e8e8;text-decoration:none;font-weight:600;font-size:14.5px;padding:10px 13px;border-radius:999px}
+nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+.mast-rule{border-top:1px solid rgba(255,255,255,.14)}
+.dateline{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:9px 0;font-size:12.5px;color:#9fc3c6;font-family:"IBM Plex Mono",monospace}
+.hero{padding:34px 0 8px}
+.kicker{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.chip{background:var(--teal-soft);color:var(--teal);padding:5px 11px;border-radius:999px;letter-spacing:.05em}
+h1{font-family:"Newsreader",Georgia,serif;font-weight:600;font-size:clamp(34px,5.6vw,56px);line-height:1.06;letter-spacing:-.015em;margin:16px 0 14px;max-width:22ch}
+.dek{font-family:"Newsreader",Georgia,serif;font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:62ch;margin:0 0 10px}
+section{padding:30px 0 6px}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:26px}
+.sec-head h2{font-family:"Newsreader",serif;font-size:clamp(25px,3.6vw,34px);margin:0;font-weight:600;letter-spacing:-.01em}
+.sec-head p{margin:0;color:var(--muted);font-size:14.5px;max-width:46ch}
+.article{font-family:"Newsreader",Georgia,serif;font-size:19.5px;line-height:1.72;max-width:72ch}
+.article p{margin:0 0 20px}
+.article p:first-of-type::first-letter{font-size:58px;line-height:.85;float:left;padding:6px 10px 0 0;font-weight:600;color:var(--teal)}
+.vocab{font-weight:600;border-bottom:2px dotted var(--coral);cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;padding:0 1px;color:inherit;font-family:inherit;font-size:inherit;min-height:0;display:inline}
+.vocab:hover{background:var(--coral-soft)}
+.vocab-note{font-family:"Libre Franklin",sans-serif;font-size:13.5px;color:var(--muted);background:var(--amber-soft);border-radius:10px;padding:10px 14px;margin:-8px 0 20px;line-height:1.5;max-width:72ch}
+.vocab-note b{color:var(--ink)}
+.vocab-note .ipa{font-family:"IBM Plex Mono",monospace;color:var(--amber)}
+.watch-video{width:100%;max-width:360px;display:block;margin:0 auto;border-radius:22px;background:var(--navy);box-shadow:var(--shadow);aspect-ratio:9/16}
+.caption{font-size:12.5px;color:var(--muted);margin-top:9px;text-align:center}
+.source{font-family:"Libre Franklin",sans-serif;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:34px;line-height:1.6;max-width:72ch}
+.backlink{margin-top:30px;font-weight:600;font-size:15.5px}
+footer{margin-top:70px;background:var(--navy);color:#b9d2d4;padding:38px 0 46px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:#fff;font-size:17px}
+footer p{margin:6px 0 0;font-size:13.5px;max-width:52ch}
+footer .mono{font-size:12.5px}
+@media (max-width:560px){
+  .wrap{padding:0 16px}
+  .article{font-size:18.5px}
+  nav a{padding:9px 10px;font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-in">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">C</span>
+        <span><b>Carol Tech Reference</b><span>One idea from science, every day</span></span>
+      </a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="index.html#archive">Archive</a>
+        <a href="index.html#vocabulary">Vocabulary</a>
+        <a href="index.html#about">About</a>
+      </nav>
+    </div>
+    <div class="mast-rule"></div>
+    <div class="dateline"><span>SATURDAY, DECEMBER 26, 2026</span><span>MEDICINE · DAILY REFERENCE</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <div class="kicker"><span class="chip" style="background:#c2185b22;color:#c2185b">Medicine</span><span>December 26, 2026</span><span aria-hidden="true">·</span><span>3 min read</span><span aria-hidden="true">·</span><span>2:16 video</span></div>
+    <h1>A Protein Circuit That Hunts Cancer Cells</h1>
+    <p class="dek">Caltech engineers built a tiny protein circuit that senses a cancer signal inside a cell and kills only that cell, leaving healthy cells alone.</p>
+  </div>
+
+  <section id="read">
+    <div class="sec-head"><h2>Read it, then watch it</h2><p>Hard words are underlined. Tap any of them for its pronunciation and a simple definition.</p></div>
+    <article class="article">
+        <p>Cancer treatment has two common problems. <button class="vocab" data-word="chemotherapy">Chemotherapy</button> kills cancer cells, but it also harms healthy cells. Newer targeted drugs attack only diseased cells, yet they often work slowly, so cancer cells have time to change and escape. A team at Caltech now reports a third idea in <em>Science</em>: a tiny protein circuit that can sense cancer inside a cell and kill that cell selectively, while leaving healthy cells alone.</p>
+        <div class="vocab-note" id="vocabNote"><b>Tap an underlined word</b> and its pronunciation and meaning will appear here.</div>
+        <p>The circuit watches a gene called RAS, the most commonly <button class="vocab" data-word="mutated">mutated</button> gene in cancer. RAS is an <button class="vocab" data-word="oncogene">oncogene</button>, a gene that tells a cell to <button class="vocab" data-word="proliferate">proliferate</button> and grow. When RAS is mutated, the signal gets stuck on, and the cell grows out of control. Drugs that block RAS can help at first, but cells often adapt and find other ways to grow.</p>
+        <p>The new system works like a small robot made of proteins. A sensor protein detects the activity of mutant RAS. Only then do the other proteins join together and switch on an effector protein that quickly causes cell death. In healthy cells, nothing happens. The whole system is written as messenger RNA and sent into cells transiently, in <button class="vocab" data-word="lipid">lipid</button> <button class="vocab" data-word="nanoparticles">nanoparticles</button>, by an injection similar to a modern COVID-19 vaccine. In dishes, it killed cancer cells within four days while healthy cells kept growing normally.</p>
+        <p>In mice, the circuit cleared tumours from the liver, even after the tumours had grown for many days. The team also tested resistance for two months. Cells treated with RAS drugs became up to 60 times more resistant to them, but cells treated with the circuit stayed just as sensitive. This is still early, preclinical work in cells and animals, not in patients, and safety in people is unknown. Still, because the design is modular, the same idea might one day be rebuilt to hunt other cancer mutations.</p>
+    </article>
+  </section>
+
+  <section id="watch">
+    <div class="sec-head"><h2>Watch the video</h2><p>The short vertical video for this reference.</p></div>
+    <video class="watch-video" controls preload="metadata" src="protein-circuit.mp4" playsinline></video>
+    <p class="caption">▶ 2:16 · A Protein Circuit That Hunts Cancer Cells</p>
+    <div class="source">Source: Lu, A.C., Moeller, L., Moore, S. et al., &ldquo;Engineered protein circuits for cancer therapy&rdquo;, <em>Science</em>, 3 December 2026. DOI: <a href="https://www.science.org/doi/10.1126/science.ady7257">10.1126/science.ady7257</a> &middot; Caltech news release, 16 December 2026.</div>
+    <p class="backlink"><a href="index.html">← Back to all articles</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <b>Carol Tech Reference</b>
+      <p>One idea from science, every day — explained in plain English, with sources.</p>
+    </div>
+    <div class="mono">NEW REFERENCE EVERY MORNING<br>ARTICLES · VIDEOS · VOCABULARY</div>
+  </div>
+</footer>
+
+<script>
+var WORDS = {
+  chemotherapy:{word:"chemotherapy",ipa:"/ˌkiː.moʊˈθer.ə.pi/",def:"A treatment that uses strong drugs to kill cancer cells — but it can harm healthy cells too."},
+  mutated:{word:"mutated",ipa:"/mjuːˈteɪtɪd/",def:"Changed in its DNA code, so the gene no longer works in the normal way."},
+  oncogene:{word:"oncogene",ipa:"/ˈɒŋkəʊdʒiːn/",def:"A gene that tells a cell to grow and divide; when it goes wrong, it can help cause cancer."},
+  proliferate:{word:"proliferate",ipa:"/prəˈlɪfəreɪt/",def:"To multiply quickly, making many more cells."},
+  lipid:{word:"lipid",ipa:"/ˈlɪpɪd/",def:"A fat or fat-like substance; here it forms the tiny bubbles that carry the RNA into cells."},
+  nanoparticles:{word:"nanoparticles",ipa:"/ˈnænoʊˌpɑːrtɪkəlz/",def:"Extremely small particles, thousands of times thinner than a hair, used to carry medicine into cells."}
+};
+var note = document.getElementById('vocabNote');
+document.querySelectorAll('.vocab').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var w = WORDS[btn.dataset.word];
+    note.innerHTML = '<b>' + w.word + '</b> <span class="ipa">' + w.ipa + '</span> — ' + w.def;
+    note.scrollIntoView({block:'nearest', behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>
